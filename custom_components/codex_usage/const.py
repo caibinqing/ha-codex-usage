@@ -44,11 +44,11 @@ SENSOR_DEFINITIONS = [
     ("week_usage_percent", "Weekly Usage", "%", "mdi:calendar-week", None),
     ("week_reset_time", "Weekly Reset Time", None, "mdi:calendar-clock", "timestamp"),
     ("plan_type", "Plan Type", None, "mdi:card-account-details", None),
-    ("credits_balance", "Credits Balance", None, "mdi:cash-multiple", None),
+    ("credits_balance", "Credits Balance", "credits", "mdi:cash-multiple", None),
     (
         "reset_credits_available",
         "Rate Limit Reset Credits",
-        None,
+        "credits",
         "mdi:ticket-confirmation",
         None,
     ),
